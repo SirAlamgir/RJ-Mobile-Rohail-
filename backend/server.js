@@ -39,6 +39,7 @@ app.use(
 const isProduction = process.env.NODE_ENV === 'production';
 
 const allowedOrigins = [
+  'https://frontend-sand-phi-as70sfj9j1.vercel.app/' ,
   'http://localhost:5173',
   'http://127.0.0.1:5173',
   'http://localhost:5174',
