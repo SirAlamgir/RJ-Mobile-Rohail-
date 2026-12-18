@@ -4,7 +4,7 @@ const getBaseUrl = () => {
   if (import.meta.env.VITE_API_URL) return import.meta.env.VITE_API_URL;
   if (typeof window !== 'undefined' && window.location) {
     const host = window.location.hostname || 'localhost';
-    if (host === 'localhost:5000' || host === '127.0.0.1:5000' || host === 'https://backend-sigma-kohl-82.vercel.app') {
+    if ( host === 'https://backend-sigma-kohl-82.vercel.app') {
       return `http://${host}/api`;
     }
   }
